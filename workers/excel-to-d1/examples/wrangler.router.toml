@@ -1,0 +1,10 @@
+# Example wrangler.toml for the email-router worker
+name = "email-router"
+main = "email-router.ts"
+compatibility_date = "2024-06-03"
+compatibility_flags = ["nodejs_compat"]
+
+# Service binding to the Excel processor worker
+[[services]]
+binding = "EXCEL_PROCESSOR"
+service = "excel-to-d1-worker"

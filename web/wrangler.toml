@@ -1,0 +1,9 @@
+name = "commercialexcel-web"
+pages_build_output_dir = ".svelte-kit/cloudflare"
+compatibility_date = "2024-06-01"
+compatibility_flags = ["nodejs_compat"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "gas-reports-db"
+database_id = "7f9356ce-2363-4401-aed6-1bfcb8a5f8fe"

@@ -1,0 +1,24 @@
+{
+  "name": "excel-to-d1-worker",
+  "version": "1.0.0",
+  "description": "Cloudflare Worker that reads Excel gas nomination/delivery reports and writes to D1",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "format": "prettier --write .",
+    "lint": "eslint src/",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20240603.0",
+    "typescript": "^5.4.5",
+    "wrangler": "^3.57.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

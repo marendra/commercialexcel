@@ -1,0 +1,18 @@
+name = "excel-to-d1-worker"
+main = "src/index.ts"
+compatibility_date = "2024-06-03"
+compatibility_flags = ["nodejs_compat"]
+
+# D1 Database binding
+[[d1_databases]]
+binding = "DB"
+database_name = "gas-reports-db"
+database_id = "7f9356ce-2363-4401-aed6-1bfcb8a5f8fe"
+
+# KV Namespace for tracking last processed dates
+[[kv_namespaces]]
+binding = "TRACKER_KV"
+id = "6256eac80f294eabae0d089e15f7916d"
+
+# Optional: add a route if you want a custom domain
+# routes = [{ pattern = "api.yourdomain.com/*", custom_domain = true }]

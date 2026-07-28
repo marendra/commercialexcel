@@ -1,0 +1,22 @@
+{
+  "name": "email-router",
+  "version": "1.0.0",
+  "description": "Cloudflare Email Routing Worker that parses forwarded emails and routes Excel attachments to the Excel-to-D1 processor",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "postal-mime": "^2.4.3"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20240603.0",
+    "typescript": "^5.4.5",
+    "wrangler": "^3.57.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
